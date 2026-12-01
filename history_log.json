@@ -451,7 +451,7 @@
     "latestSpreadPrice": -114,
     "atsStatus": "WIN",
     "atsProfit100": 90.91,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "60d0c074801985c1062795362a24200e": {
     "id": "60d0c074801985c1062795362a24200e",
@@ -478,7 +478,7 @@
     "latestSpreadPrice": -114,
     "atsStatus": "LOSS",
     "atsProfit100": -100.0,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "f7d3ae7a8fe2438cef7d7d7bc67e31db": {
     "id": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
@@ -505,7 +505,7 @@
     "latestSpreadPrice": -110,
     "atsStatus": "PUSH",
     "atsProfit100": 0.0,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "e9da808e36e1b7475698a57465ad4519": {
     "id": "e9da808e36e1b7475698a57465ad4519",
@@ -532,7 +532,7 @@
     "latestSpreadPrice": -115,
     "atsStatus": "LOSS",
     "atsProfit100": -100.0,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "81a8fee5b649a3ad5ad59e9528f2f376": {
     "id": "81a8fee5b649a3ad5ad59e9528f2f376",
@@ -559,7 +559,7 @@
     "latestSpreadPrice": -108,
     "atsStatus": "WIN",
     "atsProfit100": 90.91,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "5ea0e3ea5944b0ad5169f21c0787b331": {
     "id": "5ea0e3ea5944b0ad5169f21c0787b331",
@@ -586,7 +586,7 @@
     "latestSpreadPrice": -109,
     "atsStatus": "WIN",
     "atsProfit100": 90.91,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "c64ceba13ede564e8658693e3171e7f9": {
     "id": "c64ceba13ede564e8658693e3171e7f9",
@@ -613,7 +613,7 @@
     "latestSpreadPrice": -110,
     "atsStatus": "LOSS",
     "atsProfit100": -100.0,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "69a1dbe9de3d3212c3a7a55be5d204ab": {
     "id": "69a1dbe9de3d3212c3a7a55be5d204ab",
@@ -640,7 +640,7 @@
     "latestSpreadPrice": -109,
     "atsStatus": "WIN",
     "atsProfit100": 90.91,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "d68dced0b26726890b9c79bd19a5ffe5": {
     "id": "d68dced0b26726890b9c79bd19a5ffe5",
@@ -667,7 +667,7 @@
     "latestSpreadPrice": -113,
     "atsStatus": "WIN",
     "atsProfit100": 90.91,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "eaa993c3d62d6b5aeb6142cdd7862fd5": {
     "id": "eaa993c3d62d6b5aeb6142cdd7862fd5",
@@ -694,7 +694,7 @@
     "latestSpreadPrice": -111,
     "atsStatus": "LOSS",
     "atsProfit100": -100.0,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "2cdaecba7c0bff9b58a48a82e6ee17a7": {
     "id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
@@ -709,16 +709,19 @@
     "openingSpread": "BUC -2.5",
     "gap": 0,
     "valueRating": 0.0,
-    "status": "PENDING",
-    "finalScore": null,
-    "profit100": null,
+    "status": "LOSS",
+    "finalScore": "Carolina Panthers 38 - Tampa Bay Buccaneers 20",
+    "profit100": -100.0,
     "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
     "latestFavTeam": "Tampa Bay Buccaneers",
     "latestLeadML": -179,
     "latestSpread": "BUC -3.5",
     "snapshots": 20,
     "latestSpreadPoint": -3.5,
-    "latestSpreadPrice": -102
+    "latestSpreadPrice": -102,
+    "atsStatus": "LOSS",
+    "atsProfit100": -100.0,
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "222a2887819bb18d9b9572aef63d9b9e": {
     "id": "222a2887819bb18d9b9572aef63d9b9e",
@@ -1661,11 +1664,11 @@
     "status": "PENDING",
     "finalScore": null,
     "profit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Kansas City Chiefs",
-    "latestLeadML": -126,
+    "latestLeadML": -130,
     "latestSpread": "CHI -2.5",
-    "snapshots": 15,
+    "snapshots": 16,
     "latestSpreadPoint": -2.5,
     "latestSpreadPrice": -106
   },
@@ -1685,11 +1688,11 @@
     "status": "PENDING",
     "finalScore": null,
     "profit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Detroit Lions",
-    "latestLeadML": -249,
+    "latestLeadML": -258,
     "latestSpread": "LIO -5.5",
-    "snapshots": 14,
+    "snapshots": 15,
     "latestSpreadPoint": -5.5,
     "latestSpreadPrice": -107
   },
@@ -1709,11 +1712,11 @@
     "status": "PENDING",
     "finalScore": null,
     "profit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Chicago Bears",
-    "latestLeadML": -183,
+    "latestLeadML": -191,
     "latestSpread": "BEA -3.5",
-    "snapshots": 14,
+    "snapshots": 15,
     "latestSpreadPoint": -3.5,
     "latestSpreadPrice": -107
   },
@@ -1733,11 +1736,11 @@
     "status": "PENDING",
     "finalScore": null,
     "profit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Cincinnati Bengals",
-    "latestLeadML": -339,
+    "latestLeadML": -362,
     "latestSpread": "BEN -7.0",
-    "snapshots": 15,
+    "snapshots": 16,
     "latestSpreadPoint": -7.0,
     "latestSpreadPrice": -114
   },
@@ -1757,11 +1760,11 @@
     "status": "PENDING",
     "finalScore": null,
     "profit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Denver Broncos",
     "latestLeadML": -1380,
     "latestSpread": "BRO -14.5",
-    "snapshots": 10,
+    "snapshots": 11,
     "latestSpreadPoint": -14.5,
     "latestSpreadPrice": -113
   },
@@ -1781,11 +1784,11 @@
     "status": "PENDING",
     "finalScore": null,
     "profit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Green Bay Packers",
     "latestLeadML": -331,
     "latestSpread": "PAC -7.0",
-    "snapshots": 15,
+    "snapshots": 16,
     "latestSpreadPoint": -7.0,
     "latestSpreadPrice": -108
   },
@@ -1805,13 +1808,13 @@
     "status": "PENDING",
     "finalScore": null,
     "profit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Tampa Bay Buccaneers",
-    "latestLeadML": -344,
-    "latestSpread": "BUC -6.5",
-    "snapshots": 14,
-    "latestSpreadPoint": -6.5,
-    "latestSpreadPrice": -123
+    "latestLeadML": -396,
+    "latestSpread": "BUC -7.0",
+    "snapshots": 15,
+    "latestSpreadPoint": -7.0,
+    "latestSpreadPrice": -112
   },
   "a5495c3360b3bb13da76ba23a675c9ef": {
     "id": "a5495c3360b3bb13da76ba23a675c9ef",
@@ -1829,11 +1832,11 @@
     "status": "PENDING",
     "finalScore": null,
     "profit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "San Francisco 49ers",
-    "latestLeadML": -282,
+    "latestLeadML": -283,
     "latestSpread": "49E -6.0",
-    "snapshots": 11,
+    "snapshots": 12,
     "latestSpreadPoint": -6.0,
     "latestSpreadPrice": -107
   },
@@ -1853,11 +1856,11 @@
     "status": "PENDING",
     "finalScore": null,
     "profit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Washington Commanders",
-    "latestLeadML": -272,
+    "latestLeadML": -268,
     "latestSpread": "COM -5.5",
-    "snapshots": 14,
+    "snapshots": 15,
     "latestSpreadPoint": -5.5,
     "latestSpreadPrice": -109
   },
@@ -1877,11 +1880,11 @@
     "status": "PENDING",
     "finalScore": null,
     "profit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Philadelphia Eagles",
     "latestLeadML": -222,
     "latestSpread": "EAG -4.5",
-    "snapshots": 13,
+    "snapshots": 14,
     "latestSpreadPoint": -4.5,
     "latestSpreadPrice": -114
   },
@@ -1901,11 +1904,11 @@
     "status": "PENDING",
     "finalScore": null,
     "profit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Buffalo Bills",
-    "latestLeadML": -524,
+    "latestLeadML": -504,
     "latestSpread": "BIL -9.5",
-    "snapshots": 14,
+    "snapshots": 15,
     "latestSpreadPoint": -9.5,
     "latestSpreadPrice": -113
   },
@@ -1925,13 +1928,13 @@
     "status": "PENDING",
     "finalScore": null,
     "profit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Minnesota Vikings",
-    "latestLeadML": -299,
+    "latestLeadML": -306,
     "latestSpread": "VIK -6.5",
-    "snapshots": 15,
+    "snapshots": 16,
     "latestSpreadPoint": -6.5,
-    "latestSpreadPrice": -115
+    "latestSpreadPrice": -110
   },
   "26bf8e165d2d273ed0772a355f07ab16": {
     "id": "26bf8e165d2d273ed0772a355f07ab16",
@@ -1949,13 +1952,13 @@
     "status": "PENDING",
     "finalScore": null,
     "profit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Houston Texans",
-    "latestLeadML": -156,
-    "latestSpread": "TEX -3.0",
-    "snapshots": 10,
-    "latestSpreadPoint": -3.0,
-    "latestSpreadPrice": -105
+    "latestLeadML": -147,
+    "latestSpread": "TEX -2.5",
+    "snapshots": 11,
+    "latestSpreadPoint": -2.5,
+    "latestSpreadPrice": -118
   },
   "0db4646c964ecdff19957373fe707546": {
     "id": "0db4646c964ecdff19957373fe707546",
@@ -1973,11 +1976,11 @@
     "status": "PENDING",
     "finalScore": null,
     "profit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Seattle Seahawks",
     "latestLeadML": -300,
     "latestSpread": "SEA -6.5",
-    "snapshots": 13,
+    "snapshots": 14,
     "latestSpreadPoint": -6.5,
     "latestSpreadPrice": -115
   },
@@ -3696,13 +3699,13 @@
     "finalScore": null,
     "profit100": null,
     "atsProfit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Philadelphia 76ers",
-    "latestLeadML": -113,
-    "latestSpread": "76E -2.5",
-    "latestSpreadPoint": -2.5,
-    "latestSpreadPrice": -112,
-    "snapshots": 6
+    "latestLeadML": -124,
+    "latestSpread": "76E -1.5",
+    "latestSpreadPoint": -1.5,
+    "latestSpreadPrice": -114,
+    "snapshots": 7
   },
   "efc7c7c4a8de1f77ebb8ecd5d7282038": {
     "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
@@ -3724,13 +3727,13 @@
     "finalScore": null,
     "profit100": null,
     "atsProfit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "San Antonio Spurs",
-    "latestLeadML": -324,
+    "latestLeadML": -310,
     "latestSpread": "SPU -8.5",
     "latestSpreadPoint": -8.5,
     "latestSpreadPrice": -110,
-    "snapshots": 6
+    "snapshots": 7
   },
   "660e53501179ad96e6e960f9b259529e": {
     "id": "660e53501179ad96e6e960f9b259529e",
@@ -3752,13 +3755,13 @@
     "finalScore": null,
     "profit100": null,
     "atsProfit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Boston Celtics",
     "latestLeadML": -174,
     "latestSpread": "CEL -3.5",
     "latestSpreadPoint": -3.5,
     "latestSpreadPrice": -105,
-    "snapshots": 6
+    "snapshots": 7
   },
   "c831f17ecf92e2899770e70dd077daad": {
     "id": "c831f17ecf92e2899770e70dd077daad",
@@ -3780,13 +3783,13 @@
     "finalScore": null,
     "profit100": null,
     "atsProfit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Portland Trail Blazers",
     "latestLeadML": -217,
     "latestSpread": "BLA -5.5",
     "latestSpreadPoint": -5.5,
-    "latestSpreadPrice": -115,
-    "snapshots": 6
+    "latestSpreadPrice": -105,
+    "snapshots": 7
   },
   "4bd283b56c39833be76560b01ffa13a4": {
     "id": "4bd283b56c39833be76560b01ffa13a4",
@@ -3815,7 +3818,7 @@
     "latestSpreadPoint": -2.5,
     "latestSpreadPrice": -106,
     "snapshots": 3,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "ebe57bacdd38a77e9b672e58528b0fce": {
     "id": "ebe57bacdd38a77e9b672e58528b0fce",
@@ -3844,7 +3847,7 @@
     "latestSpreadPoint": -7.5,
     "latestSpreadPrice": 100,
     "snapshots": 3,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "2e9a7d84e410bdc748e3ae873274abe8": {
     "id": "2e9a7d84e410bdc748e3ae873274abe8",
@@ -3873,7 +3876,7 @@
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": 105,
     "snapshots": 2,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "181ab785c9c2ca31d695c5e51238f74e": {
     "id": "181ab785c9c2ca31d695c5e51238f74e",
@@ -3902,7 +3905,7 @@
     "latestSpreadPoint": -3.5,
     "latestSpreadPrice": 110,
     "snapshots": 3,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "26e59e2a8b2f6c27e65521cc6c575071": {
     "id": "26e59e2a8b2f6c27e65521cc6c575071",
@@ -3931,7 +3934,7 @@
     "latestSpreadPoint": -17.5,
     "latestSpreadPrice": -112,
     "snapshots": 2,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "74d9e88c1fd92a4ac2080638ff6609f8": {
     "id": "74d9e88c1fd92a4ac2080638ff6609f8",
@@ -3960,7 +3963,7 @@
     "latestSpreadPoint": -7.5,
     "latestSpreadPrice": 102,
     "snapshots": 2,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "9e8c8437d6a8b9db51a082a9005f28a1": {
     "id": "9e8c8437d6a8b9db51a082a9005f28a1",
@@ -3989,7 +3992,7 @@
     "latestSpreadPoint": -5.5,
     "latestSpreadPrice": -110,
     "snapshots": 2,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "f66a6f648547af78d03e6650d6d7ccc6": {
     "id": "f66a6f648547af78d03e6650d6d7ccc6",
@@ -4018,7 +4021,7 @@
     "latestSpreadPoint": -2.5,
     "latestSpreadPrice": -104,
     "snapshots": 2,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "7410d74e93358cbc8124db3fb9af2e53": {
     "id": "7410d74e93358cbc8124db3fb9af2e53",
@@ -4047,7 +4050,7 @@
     "latestSpreadPoint": -3.5,
     "latestSpreadPrice": -114,
     "snapshots": 2,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "5aeadcadff3284becae4c7279bd252ec": {
     "id": "5aeadcadff3284becae4c7279bd252ec",
@@ -4076,7 +4079,7 @@
     "latestSpreadPoint": -12.5,
     "latestSpreadPrice": -105,
     "snapshots": 2,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "077041bb6b66ea722682979bcf86f66e": {
     "id": "077041bb6b66ea722682979bcf86f66e",
@@ -4105,7 +4108,7 @@
     "latestSpreadPoint": -2.5,
     "latestSpreadPrice": -112,
     "snapshots": 2,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "99e180a053ac5458a110ad902fa0dd6e": {
     "id": "99e180a053ac5458a110ad902fa0dd6e",
@@ -4134,7 +4137,7 @@
     "latestSpreadPoint": -9.5,
     "latestSpreadPrice": -108,
     "snapshots": 2,
-    "gradedUTC": "2026-11-30T11:08:18.731497+00:00"
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "ca5adb5a5f74083e71eef04bfd6315bc": {
     "id": "ca5adb5a5f74083e71eef04bfd6315bc",
@@ -4151,18 +4154,19 @@
     "openingSpreadPrice": 180,
     "gap": 4,
     "valueRating": 2.3,
-    "status": "PENDING",
-    "atsStatus": "PENDING",
-    "finalScore": null,
-    "profit100": null,
-    "atsProfit100": null,
+    "status": "WIN",
+    "atsStatus": "LOSS",
+    "finalScore": "Ottawa Senators 3 - Nashville Predators 2",
+    "profit100": 71.43,
+    "atsProfit100": -100.0,
     "lastUpdatedUTC": "2026-11-30T11:08:18.731497+00:00",
     "latestFavTeam": "Ottawa Senators",
     "latestLeadML": -138,
     "latestSpread": "SEN -1.5",
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": 176,
-    "snapshots": 2
+    "snapshots": 2,
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "e57f7eecd0a73bcdc59c19bbfac0a67e": {
     "id": "e57f7eecd0a73bcdc59c19bbfac0a67e",
@@ -4179,18 +4183,19 @@
     "openingSpreadPrice": 128,
     "gap": 19,
     "valueRating": 12.7,
-    "status": "PENDING",
-    "atsStatus": "PENDING",
-    "finalScore": null,
-    "profit100": null,
-    "atsProfit100": null,
+    "status": "WIN",
+    "atsStatus": "WIN",
+    "finalScore": "Carolina Hurricanes 5 - New York Rangers 0",
+    "profit100": 50.0,
+    "atsProfit100": 128.0,
     "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
     "latestFavTeam": "Carolina Hurricanes",
     "latestLeadML": -200,
     "latestSpread": "HUR -1.5",
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": 126,
-    "snapshots": 3
+    "snapshots": 3,
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "92e7c1d160b09ee3dd29c68a141d2029": {
     "id": "92e7c1d160b09ee3dd29c68a141d2029",
@@ -4207,18 +4212,19 @@
     "openingSpreadPrice": 210,
     "gap": 29,
     "valueRating": 15.8,
-    "status": "PENDING",
-    "atsStatus": "PENDING",
-    "finalScore": null,
-    "profit100": null,
-    "atsProfit100": null,
+    "status": "LOSS",
+    "atsStatus": "LOSS",
+    "finalScore": "Columbus Blue Jackets 5 - Pittsburgh Penguins 3",
+    "profit100": -100.0,
+    "atsProfit100": -100.0,
     "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
     "latestFavTeam": "Pittsburgh Penguins",
     "latestLeadML": -120,
     "latestSpread": "PEN -1.5",
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": 198,
-    "snapshots": 3
+    "snapshots": 3,
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "e50f9ea415b1d9ac72776dc7b15ecdc2": {
     "id": "e50f9ea415b1d9ac72776dc7b15ecdc2",
@@ -4235,18 +4241,19 @@
     "openingSpreadPrice": -112,
     "gap": 21,
     "valueRating": 15.5,
-    "status": "PENDING",
-    "atsStatus": "PENDING",
-    "finalScore": null,
-    "profit100": null,
-    "atsProfit100": null,
+    "status": "LOSS",
+    "atsStatus": "LOSS",
+    "finalScore": "Chicago Blackhawks 3 - Winnipeg Jets 2",
+    "profit100": -100.0,
+    "atsProfit100": -100.0,
     "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
     "latestFavTeam": "Winnipeg Jets",
     "latestLeadML": -285,
     "latestSpread": "JET -1.5",
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": -110,
-    "snapshots": 3
+    "snapshots": 3,
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "c4b95270452b6b1f7d3e24b0ebbc92a6": {
     "id": "c4b95270452b6b1f7d3e24b0ebbc92a6",
@@ -4263,18 +4270,19 @@
     "openingSpreadPrice": 180,
     "gap": 15,
     "valueRating": 8.6,
-    "status": "PENDING",
-    "atsStatus": "PENDING",
-    "finalScore": null,
-    "profit100": null,
-    "atsProfit100": null,
+    "status": "WIN",
+    "atsStatus": "LOSS",
+    "finalScore": "Philadelphia Flyers 2 - Toronto Maple Leafs 3",
+    "profit100": 74.63,
+    "atsProfit100": -100.0,
     "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
     "latestFavTeam": "Toronto Maple Leafs",
     "latestLeadML": -137,
     "latestSpread": "LEA -1.5",
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": 176,
-    "snapshots": 3
+    "snapshots": 3,
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "0c0256e4976c6cc2f31e529e734f2831": {
     "id": "0c0256e4976c6cc2f31e529e734f2831",
@@ -4291,18 +4299,19 @@
     "openingSpreadPrice": -280,
     "gap": 0,
     "valueRating": 0.0,
-    "status": "PENDING",
-    "atsStatus": "PENDING",
-    "finalScore": null,
-    "profit100": null,
-    "atsProfit100": null,
+    "status": "LOSS",
+    "atsStatus": "WIN",
+    "finalScore": "Montr\u00e9al Canadiens 0 - Utah Mammoth 1",
+    "profit100": -100.0,
+    "atsProfit100": 35.71,
     "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
     "latestFavTeam": "Montr\u00e9al Canadiens",
     "latestLeadML": -128,
     "latestSpread": "CAN -1.5",
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": 190,
-    "snapshots": 3
+    "snapshots": 3,
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "162f2ba4faa79fcb40684730850ad756": {
     "id": "162f2ba4faa79fcb40684730850ad756",
@@ -4319,18 +4328,19 @@
     "openingSpreadPrice": -104,
     "gap": 2,
     "valueRating": 1.2,
-    "status": "PENDING",
-    "atsStatus": "PENDING",
-    "finalScore": null,
-    "profit100": null,
-    "atsProfit100": null,
+    "status": "WIN",
+    "atsStatus": "WIN",
+    "finalScore": "Washington Wizards 103 - Charlotte Hornets 115",
+    "profit100": 67.57,
+    "atsProfit100": 96.15,
     "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
     "latestFavTeam": "Charlotte Hornets",
     "latestLeadML": -161,
     "latestSpread": "HOR -3.5",
     "latestSpreadPoint": -3.5,
     "latestSpreadPrice": -112,
-    "snapshots": 2
+    "snapshots": 2,
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "de9f19b83a0f6edafafcecfa5b541362": {
     "id": "de9f19b83a0f6edafafcecfa5b541362",
@@ -4347,18 +4357,19 @@
     "openingSpreadPrice": -110,
     "gap": 23,
     "valueRating": 12.5,
-    "status": "PENDING",
-    "atsStatus": "PENDING",
-    "finalScore": null,
-    "profit100": null,
-    "atsProfit100": null,
+    "status": "WIN",
+    "atsStatus": "WIN",
+    "finalScore": "Denver Nuggets 99 - Detroit Pistons 112",
+    "profit100": 83.33,
+    "atsProfit100": 90.91,
     "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
     "latestFavTeam": "Detroit Pistons",
     "latestLeadML": -176,
     "latestSpread": "PIS -4.5",
     "latestSpreadPoint": -4.5,
     "latestSpreadPrice": -110,
-    "snapshots": 2
+    "snapshots": 2,
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "c0731b6c03ea0b01b78ee4293d1f0b9c": {
     "id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
@@ -4375,18 +4386,19 @@
     "openingSpreadPrice": -115,
     "gap": 1,
     "valueRating": 0.8,
-    "status": "PENDING",
-    "atsStatus": "PENDING",
-    "finalScore": null,
-    "profit100": null,
-    "atsProfit100": null,
+    "status": "WIN",
+    "atsStatus": "LOSS",
+    "finalScore": "Oklahoma City Thunder 109 - Brooklyn Nets 101",
+    "profit100": 29.76,
+    "atsProfit100": -100.0,
     "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
     "latestFavTeam": "Oklahoma City Thunder",
     "latestLeadML": -336,
     "latestSpread": "THU -9.5",
     "latestSpreadPoint": -9.5,
     "latestSpreadPrice": -104,
-    "snapshots": 2
+    "snapshots": 2,
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "d9f21ab3a43255f67dd938ca8cb7fed9": {
     "id": "d9f21ab3a43255f67dd938ca8cb7fed9",
@@ -4403,18 +4415,19 @@
     "openingSpreadPrice": -116,
     "gap": 24,
     "valueRating": 17.0,
-    "status": "PENDING",
-    "atsStatus": "PENDING",
-    "finalScore": null,
-    "profit100": null,
-    "atsProfit100": null,
+    "status": "WIN",
+    "atsStatus": "LOSS",
+    "finalScore": "Los Angeles Lakers 105 - Houston Rockets 110",
+    "profit100": 40.98,
+    "atsProfit100": -100.0,
     "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
     "latestFavTeam": "Houston Rockets",
     "latestLeadML": -205,
     "latestSpread": "ROC -5.5",
     "latestSpreadPoint": -5.5,
     "latestSpreadPrice": -115,
-    "snapshots": 2
+    "snapshots": 2,
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "31e81e4a50181633553a1cc4f91472de": {
     "id": "31e81e4a50181633553a1cc4f91472de",
@@ -4431,18 +4444,19 @@
     "openingSpreadPrice": -105,
     "gap": 10,
     "valueRating": 6.0,
-    "status": "PENDING",
-    "atsStatus": "PENDING",
-    "finalScore": null,
-    "profit100": null,
-    "atsProfit100": null,
+    "status": "WIN",
+    "atsStatus": "WIN",
+    "finalScore": "Boston Celtics 125 - Dallas Mavericks 101",
+    "profit100": 67.57,
+    "atsProfit100": 95.24,
     "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
     "latestFavTeam": "Boston Celtics",
     "latestLeadML": -132,
     "latestSpread": "CEL -1.5",
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": -120,
-    "snapshots": 2
+    "snapshots": 2,
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "8d7d3f1801bfae92801ef12a01683623": {
     "id": "8d7d3f1801bfae92801ef12a01683623",
@@ -4459,18 +4473,19 @@
     "openingSpreadPrice": -108,
     "gap": 5,
     "valueRating": 4.4,
-    "status": "PENDING",
-    "atsStatus": "PENDING",
-    "finalScore": null,
-    "profit100": null,
-    "atsProfit100": null,
+    "status": "LOSS",
+    "atsStatus": "LOSS",
+    "finalScore": "San Antonio Spurs 125 - Milwaukee Bucks 132",
+    "profit100": -100.0,
+    "atsProfit100": -100.0,
     "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
     "latestFavTeam": "San Antonio Spurs",
     "latestLeadML": -364,
     "latestSpread": "SPU -8.5",
     "latestSpreadPoint": -8.5,
     "latestSpreadPrice": -108,
-    "snapshots": 2
+    "snapshots": 2,
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "6f9f1ab05990653e8c9b6dc806d9ecae": {
     "id": "6f9f1ab05990653e8c9b6dc806d9ecae",
@@ -4487,18 +4502,19 @@
     "openingSpreadPrice": -110,
     "gap": 3,
     "valueRating": 1.8,
-    "status": "PENDING",
-    "atsStatus": "PENDING",
-    "finalScore": null,
-    "profit100": null,
-    "atsProfit100": null,
+    "status": "WIN",
+    "atsStatus": "WIN",
+    "finalScore": "New Orleans Pelicans 113 - Sacramento Kings 105",
+    "profit100": 70.42,
+    "atsProfit100": 90.91,
     "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
     "latestFavTeam": "New Orleans Pelicans",
     "latestLeadML": -125,
     "latestSpread": "PEL -1.5",
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": -114,
-    "snapshots": 2
+    "snapshots": 2,
+    "gradedUTC": "2026-12-01T12:06:03.174930+00:00"
   },
   "18f5021e317bfc92f99f41354a3004ae": {
     "id": "18f5021e317bfc92f99f41354a3004ae",
@@ -4520,13 +4536,13 @@
     "finalScore": null,
     "profit100": null,
     "atsProfit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Detroit Red Wings",
     "latestLeadML": -162,
     "latestSpread": "WIN -1.5",
     "latestSpreadPoint": -1.5,
-    "latestSpreadPrice": 150,
-    "snapshots": 1
+    "latestSpreadPrice": 164,
+    "snapshots": 2
   },
   "8cc194f857794535b569d3138dbcb2fe": {
     "id": "8cc194f857794535b569d3138dbcb2fe",
@@ -4548,13 +4564,13 @@
     "finalScore": null,
     "profit100": null,
     "atsProfit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Florida Panthers",
     "latestLeadML": -135,
     "latestSpread": "PAN -1.5",
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": 180,
-    "snapshots": 1
+    "snapshots": 2
   },
   "73f5b6d09294aee7eca8a4fa6e6d4edf": {
     "id": "73f5b6d09294aee7eca8a4fa6e6d4edf",
@@ -4576,13 +4592,13 @@
     "finalScore": null,
     "profit100": null,
     "atsProfit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Washington Capitals",
     "latestLeadML": -325,
     "latestSpread": "CAP -1.5",
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": -130,
-    "snapshots": 1
+    "snapshots": 2
   },
   "cc139bd079840111d83d62bc353b6f46": {
     "id": "cc139bd079840111d83d62bc353b6f46",
@@ -4604,13 +4620,13 @@
     "finalScore": null,
     "profit100": null,
     "atsProfit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "New Jersey Devils",
     "latestLeadML": -265,
     "latestSpread": "DEV -1.5",
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": -108,
-    "snapshots": 1
+    "snapshots": 2
   },
   "24951cb0c4ce9bbd312763a6c8752afe": {
     "id": "24951cb0c4ce9bbd312763a6c8752afe",
@@ -4632,13 +4648,13 @@
     "finalScore": null,
     "profit100": null,
     "atsProfit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Colorado Avalanche",
     "latestLeadML": -118,
     "latestSpread": "AVA -1.5",
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": 195,
-    "snapshots": 1
+    "snapshots": 2
   },
   "b2ab1be5c7d687498cac7c541dcc4d74": {
     "id": "b2ab1be5c7d687498cac7c541dcc4d74",
@@ -4660,13 +4676,13 @@
     "finalScore": null,
     "profit100": null,
     "atsProfit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Edmonton Oilers",
     "latestLeadML": -148,
     "latestSpread": "OIL -1.5",
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": 164,
-    "snapshots": 1
+    "snapshots": 2
   },
   "f20ffee436df5e851cd1a97a25a087e4": {
     "id": "f20ffee436df5e851cd1a97a25a087e4",
@@ -4688,13 +4704,13 @@
     "finalScore": null,
     "profit100": null,
     "atsProfit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Dallas Stars",
     "latestLeadML": -170,
     "latestSpread": "STA -1.5",
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": 142,
-    "snapshots": 1
+    "snapshots": 2
   },
   "d54abe02837015c791eca34685669b40": {
     "id": "d54abe02837015c791eca34685669b40",
@@ -4716,13 +4732,13 @@
     "finalScore": null,
     "profit100": null,
     "atsProfit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Minnesota Wild",
     "latestLeadML": -155,
     "latestSpread": "WIL -1.5",
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": 145,
-    "snapshots": 1
+    "snapshots": 2
   },
   "50ca2b6f2d713f0d49bced9241511f5c": {
     "id": "50ca2b6f2d713f0d49bced9241511f5c",
@@ -4744,12 +4760,236 @@
     "finalScore": null,
     "profit100": null,
     "atsProfit100": null,
-    "lastUpdatedUTC": "2026-11-30T23:05:34.102922+00:00",
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
     "latestFavTeam": "Vegas Golden Knights",
     "latestLeadML": -125,
     "latestSpread": "KNI -1.5",
     "latestSpreadPoint": -1.5,
     "latestSpreadPrice": 195,
+    "snapshots": 2
+  },
+  "968478b41b6e76e76d67c222a52b2506": {
+    "id": "968478b41b6e76e76d67c222a52b2506",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "commenceTime": "2026-12-02T00:10:00Z",
+    "awayTeam": "Indiana Pacers",
+    "homeTeam": "Cleveland Cavaliers",
+    "firstSeenUTC": "2026-12-01T12:06:03.174930+00:00",
+    "openingFavTeam": "Cleveland Cavaliers",
+    "openingLeadML": -154,
+    "openingSpread": "CAV -3.5",
+    "openingSpreadPoint": -3.5,
+    "openingSpreadPrice": -110,
+    "gap": 6,
+    "valueRating": 3.6,
+    "status": "PENDING",
+    "atsStatus": "PENDING",
+    "finalScore": null,
+    "profit100": null,
+    "atsProfit100": null,
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
+    "latestFavTeam": "Cleveland Cavaliers",
+    "latestLeadML": -154,
+    "latestSpread": "CAV -3.5",
+    "latestSpreadPoint": -3.5,
+    "latestSpreadPrice": -110,
+    "snapshots": 1
+  },
+  "3247d10b995acdf0f33dcc9a9a41b199": {
+    "id": "3247d10b995acdf0f33dcc9a9a41b199",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "commenceTime": "2026-12-02T00:10:00Z",
+    "awayTeam": "Memphis Grizzlies",
+    "homeTeam": "Philadelphia 76ers",
+    "firstSeenUTC": "2026-12-01T12:06:03.174930+00:00",
+    "openingFavTeam": "Philadelphia 76ers",
+    "openingLeadML": -205,
+    "openingSpread": "76E -5.5",
+    "openingSpreadPoint": -5.5,
+    "openingSpreadPrice": -106,
+    "gap": 18,
+    "valueRating": 12.1,
+    "status": "PENDING",
+    "atsStatus": "PENDING",
+    "finalScore": null,
+    "profit100": null,
+    "atsProfit100": null,
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
+    "latestFavTeam": "Philadelphia 76ers",
+    "latestLeadML": -205,
+    "latestSpread": "76E -5.5",
+    "latestSpreadPoint": -5.5,
+    "latestSpreadPrice": -106,
+    "snapshots": 1
+  },
+  "9624072633d6831ccec878409de3e7f8": {
+    "id": "9624072633d6831ccec878409de3e7f8",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "commenceTime": "2026-12-02T00:40:00Z",
+    "awayTeam": "Atlanta Hawks",
+    "homeTeam": "Miami Heat",
+    "firstSeenUTC": "2026-12-01T12:06:03.174930+00:00",
+    "openingFavTeam": "Miami Heat",
+    "openingLeadML": -118,
+    "openingSpread": "HEA -1.5",
+    "openingSpreadPoint": -1.5,
+    "openingSpreadPrice": -112,
+    "gap": 20,
+    "valueRating": 10.8,
+    "status": "PENDING",
+    "atsStatus": "PENDING",
+    "finalScore": null,
+    "profit100": null,
+    "atsProfit100": null,
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
+    "latestFavTeam": "Miami Heat",
+    "latestLeadML": -118,
+    "latestSpread": "HEA -1.5",
+    "latestSpreadPoint": -1.5,
+    "latestSpreadPrice": -112,
+    "snapshots": 1
+  },
+  "0afc051c7af2551d2155356da71536b6": {
+    "id": "0afc051c7af2551d2155356da71536b6",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "commenceTime": "2026-12-02T01:10:00Z",
+    "awayTeam": "New York Knicks",
+    "homeTeam": "Chicago Bulls",
+    "firstSeenUTC": "2026-12-01T12:06:03.174930+00:00",
+    "openingFavTeam": "New York Knicks",
+    "openingLeadML": -310,
+    "openingSpread": "KNI -7.5",
+    "openingSpreadPoint": -7.5,
+    "openingSpreadPrice": -118,
+    "gap": 4,
+    "valueRating": 3.0,
+    "status": "PENDING",
+    "atsStatus": "PENDING",
+    "finalScore": null,
+    "profit100": null,
+    "atsProfit100": null,
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
+    "latestFavTeam": "New York Knicks",
+    "latestLeadML": -310,
+    "latestSpread": "KNI -7.5",
+    "latestSpreadPoint": -7.5,
+    "latestSpreadPrice": -118,
+    "snapshots": 1
+  },
+  "53f52d3ce935c2d20ea97b9fa1ee197d": {
+    "id": "53f52d3ce935c2d20ea97b9fa1ee197d",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "commenceTime": "2026-12-02T01:40:00Z",
+    "awayTeam": "Toronto Raptors",
+    "homeTeam": "Houston Rockets",
+    "firstSeenUTC": "2026-12-01T12:06:03.174930+00:00",
+    "openingFavTeam": "Houston Rockets",
+    "openingLeadML": -225,
+    "openingSpread": "ROC -6.5",
+    "openingSpreadPoint": -6.5,
+    "openingSpreadPrice": -105,
+    "gap": 2,
+    "valueRating": 1.4,
+    "status": "PENDING",
+    "atsStatus": "PENDING",
+    "finalScore": null,
+    "profit100": null,
+    "atsProfit100": null,
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
+    "latestFavTeam": "Houston Rockets",
+    "latestLeadML": -225,
+    "latestSpread": "ROC -6.5",
+    "latestSpreadPoint": -6.5,
+    "latestSpreadPrice": -105,
+    "snapshots": 1
+  },
+  "2dbdfa1ac3e7b7800f68b2f5467dfe76": {
+    "id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "commenceTime": "2026-12-02T02:10:00Z",
+    "awayTeam": "Los Angeles Clippers",
+    "homeTeam": "Phoenix Suns",
+    "firstSeenUTC": "2026-12-01T12:06:03.174930+00:00",
+    "openingFavTeam": "Phoenix Suns",
+    "openingLeadML": -255,
+    "openingSpread": "SUN -6.5",
+    "openingSpreadPoint": -6.5,
+    "openingSpreadPrice": -115,
+    "gap": 5,
+    "valueRating": 3.6,
+    "status": "PENDING",
+    "atsStatus": "PENDING",
+    "finalScore": null,
+    "profit100": null,
+    "atsProfit100": null,
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
+    "latestFavTeam": "Phoenix Suns",
+    "latestLeadML": -255,
+    "latestSpread": "SUN -6.5",
+    "latestSpreadPoint": -6.5,
+    "latestSpreadPrice": -115,
+    "snapshots": 1
+  },
+  "91ed2dba95756398ec7febd3bf857aab": {
+    "id": "91ed2dba95756398ec7febd3bf857aab",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "commenceTime": "2026-12-02T03:10:00Z",
+    "awayTeam": "Utah Jazz",
+    "homeTeam": "Golden State Warriors",
+    "firstSeenUTC": "2026-12-01T12:06:03.174930+00:00",
+    "openingFavTeam": "Golden State Warriors",
+    "openingLeadML": -168,
+    "openingSpread": "WAR -4.5",
+    "openingSpreadPoint": -4.5,
+    "openingSpreadPrice": -105,
+    "gap": 35,
+    "valueRating": 21.9,
+    "status": "PENDING",
+    "atsStatus": "PENDING",
+    "finalScore": null,
+    "profit100": null,
+    "atsProfit100": null,
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
+    "latestFavTeam": "Golden State Warriors",
+    "latestLeadML": -168,
+    "latestSpread": "WAR -4.5",
+    "latestSpreadPoint": -4.5,
+    "latestSpreadPrice": -105,
+    "snapshots": 1
+  },
+  "88fb69b40d4a7179985fb13ef4952d2e": {
+    "id": "88fb69b40d4a7179985fb13ef4952d2e",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "commenceTime": "2026-12-02T04:10:00Z",
+    "awayTeam": "Minnesota Timberwolves",
+    "homeTeam": "Portland Trail Blazers",
+    "firstSeenUTC": "2026-12-01T12:06:03.174930+00:00",
+    "openingFavTeam": "Portland Trail Blazers",
+    "openingLeadML": -142,
+    "openingSpread": "BLA -3.5",
+    "openingSpreadPoint": -3.5,
+    "openingSpreadPrice": -110,
+    "gap": 11,
+    "valueRating": 6.5,
+    "status": "PENDING",
+    "atsStatus": "PENDING",
+    "finalScore": null,
+    "profit100": null,
+    "atsProfit100": null,
+    "lastUpdatedUTC": "2026-12-01T12:06:03.174930+00:00",
+    "latestFavTeam": "Portland Trail Blazers",
+    "latestLeadML": -142,
+    "latestSpread": "BLA -3.5",
+    "latestSpreadPoint": -3.5,
+    "latestSpreadPrice": -110,
     "snapshots": 1
   }
 }
