@@ -1,14 +1,14 @@
 {
-  "lastSyncUTC": "2026-12-01T23:40:14.524835+00:00",
-  "totalMemorizedGames": 206,
-  "totalGradedGames": 153,
-  "record": "92W - 61L",
-  "winRatePct": 60.1,
-  "flat100NetProfit": -1367.69,
-  "atsGradedGames": 151,
-  "atsRecord": "63W - 88L",
+  "lastSyncUTC": "2026-12-02T12:08:18.813701+00:00",
+  "totalMemorizedGames": 217,
+  "totalGradedGames": 170,
+  "record": "102W - 68L",
+  "winRatePct": 60.0,
+  "flat100NetProfit": -1471.48,
+  "atsGradedGames": 168,
+  "atsRecord": "70W - 98L",
   "atsWinRatePct": 41.7,
-  "atsFlat100NetProfit": -2981.15,
+  "atsFlat100NetProfit": -3111.01,
   "highValue25PlusCount": 7,
   "highValue25PlusProfit": -101.96
 }
